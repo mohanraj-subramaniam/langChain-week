@@ -6,13 +6,14 @@ from langchain.chat_models import init_chat_model
 from langchain_core.prompts import ChatPromptTemplate
 import os
 
+
 load_dotenv(Path(__file__).with_name(".env"))
+#path = Path(__file__).with_name(".env")
 
-path = Path(__file__).with_name(".env")
+#for key, value in dotenv_values(path).items():
+# print(key,value)
 
-for key, value in dotenv_values(path).items():
- print(key,value)
-
-print("Found at:", find_dotenv())
-#print("Loading Chat Model...", os.stre )
-
+# 1. Read a file or site
+# 2. Get the Job Description
+# 3. Read through a skill
+#
